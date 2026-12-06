@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.keep-my-desk"
+          path="/org/gnome/shell/extensions/keep-my-desk/">
+    <key name="restore-on-login" type="b">
+      <default>true</default>
+      <summary>Restore windows at the next login</summary>
+      <description>Reopen the apps that were open and put their windows back on the same workspaces and in the same places.</description>
+    </key>
+  </schema>
+</schemalist>

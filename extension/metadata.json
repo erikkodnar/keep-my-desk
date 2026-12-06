@@ -1,0 +1,9 @@
+{
+  "name": "Keep My Desk",
+  "description": "Brings your windows back after a restart or shutdown: same apps, same workspaces, same places. A Quick Settings toggle turns it on or off for the next login.",
+  "uuid": "keep-my-desk@erikkodnar.github.io",
+  "shell-version": ["50"],
+  "settings-schema": "org.gnome.shell.extensions.keep-my-desk",
+  "url": "https://github.com/erikkodnar/keep-my-desk",
+  "version": 1
+}
